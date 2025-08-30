@@ -1,0 +1,47 @@
+{
+  "note": "5 simple Q/A pairs for minimal eval against the included sample corpus.",
+  "pairs": [
+    {
+      "q": "What does a RAG system do during query time?",
+      "a_keywords": [
+        "retrieves relevant chunks",
+        "reranks",
+        "LLM",
+        "grounded",
+        "citations"
+      ]
+    },
+    {
+      "q": "Name two vector databases used in RAG.",
+      "a_keywords": [
+        "Qdrant",
+        "Pinecone"
+      ]
+    },
+    {
+      "q": "What is a typical chunk size and overlap?",
+      "a_keywords": [
+        "800",
+        "1200",
+        "10",
+        "20",
+        "overlap"
+      ]
+    },
+    {
+      "q": "Give one reranker that can improve quality.",
+      "a_keywords": [
+        "Cohere",
+        "Jina",
+        "BGE"
+      ]
+    },
+    {
+      "q": "When should the system say 'I can\u2019t answer'?",
+      "a_keywords": [
+        "insufficient evidence",
+        "add sources"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+Mini RAG Demo Knowledge Base
+============================
+
+This is a tiny sample corpus for quick evaluation.
+
+Section: Introduction
+- A Retrieval-Augmented Generation (RAG) system stores document chunks as vectors in a vector database.
+- During query time, it retrieves relevant chunks, optionally reranks them, and sends them to an LLM to generate grounded answers with citations.
+- Typical chunk sizes are 800-1200 tokens with 10-20% overlap.
+
+Section: Components
+- Vector databases like Qdrant, Pinecone, Weaviate, pgvector store embeddings along with metadata for fast similarity search.
+- Embedding models include OpenAI text-embedding-3-small (1536 dims), Jina Embeddings v2, Voyage, and Nomic.
+- Rerankers like Cohere Rerank v3, Jina Reranker, and BGE can improve final context quality by reordering candidates.
+
+Section: Strategies
+- MMR (Maximal Marginal Relevance) balances relevance and diversity when choosing chunks for the context window.
+- Good metadata includes source, title, section, position, and token ranges for snippets.
+- No-answer handling: when evidence is insufficient, the system should say it can't answer and suggest adding relevant sources.
+
+Section: Costs
+- Token and cost estimates are rough and model-dependent.
+- Embeddings cost is usually much lower than LLM inference.
+- Keeping chunk sizes consistent improves retrieval quality.
